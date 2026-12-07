@@ -1,5 +1,5 @@
 (fp_lib_table
   (version 7)
-  (lib (name "DS1337")(type "KiCad")(uri "C:/Users/Tirth Kushwaha/OneDrive/Desktop/PCB/footprints/DS1337")(options "")(descr ""))
-  (lib (name "atmega328p-au")(type "KiCad")(uri "C:/Users/Tirth Kushwaha/OneDrive/Desktop/PCB/footprints/atmega328p-au")(options "")(descr ""))
+  (lib (name "DS1337S_")(type "KiCad")(uri "C:/Users/Tirth Kushwaha/OneDrive/Desktop/PCB/footprints/DS1337")(options "")(descr ""))
+  (lib (name "ATMEGA328P-AU")(type "KiCad")(uri "C:/Users/Tirth Kushwaha/OneDrive/Desktop/PCB/footprints/atmega328p-au")(options "")(descr ""))
 )
