@@ -1,4 +1,4 @@
-24744568417005630
+24744568417113357
 AAP3015
 SOT23-5_1P55X2P9_DIO
 
@@ -20,6 +20,13 @@ AP3015AKTR-G1
 0
 5
 5
+ATMEGA328P-AU
+QFP80P900X900X120-32N
+
+
+0
+32
+32
 Audio_Module
 Reverb_BTDR-1H
 Digital Reverberation Unit, http://www.belton.co.kr/inc/downfile.php?seq=17&file=pdf (footprint from http://www.uk-electronic.de/PDF/BTDR-1.pdf)
@@ -55250,7 +55257,7 @@ SMD SMT ceramic resonator filter filter hand-soldering
 0
 3
 3
-DS1337
+DS1337S_
 SOIC127P600X175-8N
 
 
@@ -99539,10 +99546,3 @@ Varistor VF
 0
 2
 2
-atmega328p-au
-QFP80P900X900X120-32N
-
-
-0
-32
-32

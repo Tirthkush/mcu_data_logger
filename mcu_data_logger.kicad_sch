@@ -3716,6 +3716,16 @@
 		)
 		(uuid "5bf11f09-4533-4334-8828-2d79004fe033")
 	)
+	(label "Vcc"
+		(at 251.206 35.814 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6156f77d-7b37-4d78-bde7-26d7378b3d37")
+	)
 	(label "mosi"
 		(at 79.248 67.564 180)
 		(effects
@@ -4049,6 +4059,21 @@
 	(rule_area
 		(polyline
 			(pts
+				(xy 61.722 86.106) (xy 112.268 86.106) (xy 113.538 84.836) (xy 113.538 25.4) (xy 62.69 25.4) (xy 61.722 26.368)
+			)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+			(fill
+				(type none)
+			)
+			(uuid 0043b5db-1920-4b0b-b7b3-4d0680849d2c)
+		)
+	)
+	(rule_area
+		(polyline
+			(pts
 				(xy 162.814 24.384) (xy 162.814 95.758) (xy 269.24 95.758) (xy 269.748 95.25) (xy 269.748 23.876)
 				(xy 163.322 23.876)
 			)
@@ -4059,23 +4084,7 @@
 			(fill
 				(type none)
 			)
-			(uuid 158b79fa-dcdc-4cc6-bfda-34c11e65cb5d)
-		)
-	)
-	(rule_area
-		(polyline
-			(pts
-				(xy 47.752 115.824) (xy 47.752 162.56) (xy 48.26 163.068) (xy 126.238 163.068) (xy 127.254 162.052)
-				(xy 127.254 116.078) (xy 127 115.824)
-			)
-			(stroke
-				(width 0)
-				(type solid)
-			)
-			(fill
-				(type none)
-			)
-			(uuid 2920f0bb-3848-45c6-8ee9-c765c4d584e7)
+			(uuid 500c3204-5132-4b19-b579-6a16f3655591)
 		)
 	)
 	(rule_area
@@ -4091,13 +4100,14 @@
 			(fill
 				(type none)
 			)
-			(uuid b2d015dd-24cf-4d59-81eb-f04a1fa68e8c)
+			(uuid 5313184a-dce3-4276-beef-837eb90504de)
 		)
 	)
 	(rule_area
 		(polyline
 			(pts
-				(xy 61.722 86.106) (xy 112.268 86.106) (xy 113.538 84.836) (xy 113.538 25.4) (xy 62.69 25.4) (xy 61.722 26.368)
+				(xy 47.752 115.824) (xy 47.752 162.56) (xy 48.26 163.068) (xy 126.238 163.068) (xy 127.254 162.052)
+				(xy 127.254 116.078) (xy 127 115.824)
 			)
 			(stroke
 				(width 0)
@@ -4106,7 +4116,7 @@
 			(fill
 				(type none)
 			)
-			(uuid baa7fccc-478d-4e1f-87a4-205ca94d64b3)
+			(uuid 7e621ef0-6b50-477b-8876-613722942b88)
 		)
 	)
 	(symbol
