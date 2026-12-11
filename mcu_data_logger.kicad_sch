@@ -795,16 +795,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/DS1337S_Maxim_Integrated.pdf"
+			(property "Description" "Real Time Clock (RTC) IC Clock/Calendar - I²C, 2-Wire Serial 8-SOIC (0.154\", 3.90mm Width)"
 				(at 0 0 0)
 				(effects
 					(font
@@ -814,7 +805,7 @@
 					(hide yes)
 				)
 			)
-			(property "DESCRIPTION" "Real Time Clock (RTC) IC Clock/Calendar - I²C, 2-Wire Serial 8-SOIC (0.154\", 3.90mm Width)"
+			(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/DS1337S_Maxim_Integrated.pdf"
 				(at 0 0 0)
 				(effects
 					(font
@@ -3337,16 +3328,6 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 128.524) (xy 64.77 129.032)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ca189061-52b1-4f01-b3a6-80b411904c48")
-	)
-	(wire
-		(pts
 			(xy 243.332 118.618) (xy 257.81 118.618)
 		)
 		(stroke
@@ -3546,7 +3527,7 @@
 		(uuid "faeb786f-6699-4851-990d-eabdec2e9614")
 	)
 	(label "Vcc"
-		(at 64.77 128.524 0)
+		(at 64.77 129.032 0)
 		(effects
 			(font
 				(size 1.27 1.27)
